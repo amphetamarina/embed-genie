@@ -1,9 +1,7 @@
 import Head from 'next/head'
 import Image from 'next/image'
-import { Inter } from 'next/font/google'
 import styles from '@/styles/Home.module.css'
 
-const inter = Inter({ subsets: ['latin'] })
 
 export default function Home() {
   return (
@@ -17,6 +15,7 @@ export default function Home() {
       <main className={styles.main}>
 
         <div className={styles.center}>
+          <h1 className={styles.title}>Embed Genie</h1>
           <Image
             className={styles.logo}
             src="/next.svg"
@@ -25,6 +24,7 @@ export default function Home() {
             height={37}
             priority
           />
+          <button className={styles.button}>Upload any document.</button>
         </div>
      
       
